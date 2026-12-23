@@ -1,0 +1,526 @@
+{
+  "schemaVersion": 3,
+  "programName": "Friday Training Program",
+  "cohort": "December 2026",
+  "students": [
+    {
+      "id": "stu-01",
+      "name": "Amara Okafor",
+      "role": "Group A",
+      "email": "amara.okafor@training.local",
+      "phone": "+234 803 412 8810",
+      "joinedAt": "2026-12-09T09:00:00.000Z"
+    },
+    {
+      "id": "stu-02",
+      "name": "Daniel Mensah",
+      "role": "Group A",
+      "email": "daniel.mensah@training.local",
+      "phone": "+234 805 628 4192",
+      "joinedAt": "2026-12-09T09:00:00.000Z"
+    },
+    {
+      "id": "stu-03",
+      "name": "Sofia Martinez",
+      "role": "Group A",
+      "email": "sofia.martinez@training.local",
+      "phone": "+1 512 409 7318",
+      "joinedAt": "2026-12-09T09:00:00.000Z"
+    },
+    {
+      "id": "stu-04",
+      "name": "Liam Patel",
+      "role": "Group B",
+      "email": "liam.patel@training.local",
+      "phone": "+44 7700 900412",
+      "joinedAt": "2026-12-09T09:00:00.000Z"
+    },
+    {
+      "id": "stu-05",
+      "name": "Chinedu Nwosu",
+      "role": "Group B",
+      "email": "chinedu.nwosu@training.local",
+      "phone": "+234 809 331 5527",
+      "joinedAt": "2026-12-09T09:00:00.000Z"
+    },
+    {
+      "id": "stu-06",
+      "name": "Hannah Kim",
+      "role": "Group B",
+      "email": "hannah.kim@training.local",
+      "phone": "+82 10 4829 3104",
+      "joinedAt": "2026-12-09T09:00:00.000Z"
+    },
+    {
+      "id": "stu-07",
+      "name": "Mateus Silva",
+      "role": "Group C",
+      "email": "mateus.silva@training.local",
+      "phone": "+55 11 98214 6035",
+      "joinedAt": "2026-12-09T09:00:00.000Z"
+    },
+    {
+      "id": "stu-08",
+      "name": "Zainab Hassan",
+      "role": "Group C",
+      "email": "zainab.hassan@training.local",
+      "phone": "+234 802 774 1986",
+      "joinedAt": "2026-12-09T09:00:00.000Z"
+    },
+    {
+      "id": "stu-09",
+      "name": "Noah Lindqvist",
+      "role": "Group C",
+      "email": "noah.lindqvist@training.local",
+      "phone": "+46 70 612 4490",
+      "joinedAt": "2026-12-09T09:00:00.000Z"
+    },
+    {
+      "id": "stu-10",
+      "name": "Priya Nair",
+      "role": "Group A",
+      "email": "priya.nair@training.local",
+      "phone": "+91 98204 51736",
+      "joinedAt": "2026-12-09T09:00:00.000Z"
+    }
+  ],
+  "memberDetails": {
+    "stu-01": {
+      "weight": "62 kg",
+      "age": "24",
+      "dateOfBirth": "2002-04-12"
+    },
+    "stu-02": {
+      "weight": "74 kg",
+      "age": "27",
+      "dateOfBirth": "1999-08-19"
+    },
+    "stu-03": {
+      "weight": "58 kg",
+      "age": "23",
+      "dateOfBirth": "2003-01-25"
+    },
+    "stu-04": {
+      "weight": "79 kg",
+      "age": "26",
+      "dateOfBirth": "2000-11-03"
+    },
+    "stu-05": {
+      "weight": "81 kg",
+      "age": "28",
+      "dateOfBirth": "1998-06-14"
+    },
+    "stu-06": {
+      "weight": "55 kg",
+      "age": "22",
+      "dateOfBirth": "2004-09-08"
+    },
+    "stu-07": {
+      "weight": "76 kg",
+      "age": "25",
+      "dateOfBirth": "2001-03-21"
+    },
+    "stu-08": {
+      "weight": "60 kg",
+      "age": "24",
+      "dateOfBirth": "2002-07-30"
+    },
+    "stu-09": {
+      "weight": "83 kg",
+      "age": "29",
+      "dateOfBirth": "1997-12-05"
+    },
+    "stu-10": {
+      "weight": "57 kg",
+      "age": "23",
+      "dateOfBirth": "2003-05-17"
+    }
+  },
+  "sessions": [
+    {
+      "id": "week-2026-12-04",
+      "title": "First Week — December",
+      "date": "2026-12-04",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "location": "Training Hall B",
+      "instructor": "David Adeyemi",
+      "locked": false,
+      "accessCode": "FRI-20261204-5133",
+      "requireAccessCode": true,
+      "meetUrl": null,
+      "meetCode": null,
+      "records": {
+        "stu-01": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-02": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-03": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-04": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-05": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-06": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-07": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-08": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-09": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-10": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "week-2026-12-11",
+      "title": "Second Week — December",
+      "date": "2026-12-11",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "location": "Training Hall B",
+      "instructor": "David Adeyemi",
+      "locked": false,
+      "accessCode": "FRI-20261211-2226",
+      "requireAccessCode": true,
+      "meetUrl": null,
+      "meetCode": null,
+      "records": {
+        "stu-01": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-02": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-03": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-04": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-05": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-06": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-07": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-08": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-09": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-10": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "week-2026-12-18",
+      "title": "Third Week — December",
+      "date": "2026-12-18",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "location": "Training Hall B",
+      "instructor": "David Adeyemi",
+      "locked": false,
+      "accessCode": "FRI-20261218-4409",
+      "requireAccessCode": true,
+      "meetUrl": null,
+      "meetCode": null,
+      "records": {
+        "stu-01": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-02": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-03": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-04": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-05": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-06": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-07": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-08": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-09": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-10": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "week-2026-12-25",
+      "title": "Fourth Week — December",
+      "date": "2026-12-25",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "location": "Training Hall B",
+      "instructor": "David Adeyemi",
+      "locked": false,
+      "accessCode": "FRI-20261225-2881",
+      "requireAccessCode": true,
+      "meetUrl": null,
+      "meetCode": null,
+      "records": {
+        "stu-01": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-02": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-03": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-04": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-05": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-06": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-07": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-08": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-09": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        },
+        "stu-10": {
+          "status": "unmarked",
+          "timestamp": null,
+          "markedAt": null,
+          "trainingDate": null,
+          "codeDateTag": null,
+          "note": ""
+        }
+      }
+    }
+  ],
+  "updatedAt": "2026-12-23T07:24:19.069+00:00"
+}
